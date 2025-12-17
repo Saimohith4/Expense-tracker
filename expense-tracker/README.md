@@ -1,3 +1,4 @@
+DOCUMENTATION:
 # Personal Expense Tracker (Tkinter + SQLite)
 
 The **Personal Expense Tracker** is a desktop-based application developed using **Python, Tkinter, and SQLite** to help users record, manage, and analyze their personal income and expenses in an organized manner.  
